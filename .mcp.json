@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "EffectDocs": {
+      "name": "EffectDocs",
+      "command": "/Users/kit/.bun/bin/bunx",
+      "args": [
+        "-y",
+        "effect-mcp"
+      ],
+      "transport": "stdio",
+      "scope": "project"
+    }
+  }
+}

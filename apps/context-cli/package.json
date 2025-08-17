@@ -1,0 +1,42 @@
+{
+  "name": "@apps/context-cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/main.js"
+    }
+  },
+  "main": "dist/main.js",
+  "bin": {
+    "context": "dist/main.js"
+  },
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsup",
+    "lint": "eslint src --fix",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@effect/cli": "^0.69.0",
+    "@effect/platform": "^0.90.3",
+    "@effect/platform-node": "^0.94.0",
+    "clipboardy": "^4.0.0",
+    "effect": "^3.17.7",
+    "fast-glob": "^3.3.3",
+    "fast-xml-parser": "^5.2.5",
+    "ignore": "^7.0.5",
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "@effect/language-service": "^0.28.3",
+    "@effect/vitest": "^0.25.0",
+    "@eslint/js": "^9.31.0",
+    "eslint": "^9.0.0",
+    "tsup": "^8.0.0",
+    "ts-patch": "^3.3.0",
+    "typescript-eslint": "^8.38.0",
+    "vitest": "^3.2.4"
+  }
+}

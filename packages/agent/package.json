@@ -1,0 +1,33 @@
+{
+  "name": "@packages/agent",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint src --fix",
+    "test": "vitest --passWithNoTests"
+  },
+  "dependencies": {
+    "@effect/ai": "^0.26.0",
+    "@effect/ai-anthropic": "^0.16.0",
+    "@effect/cli": "^0.69.0",
+    "@effect/platform": "^0.90.3",
+    "@effect/platform-node": "^0.94.0",
+    "@effect/rpc": "^0.69.0",
+    "effect": "^3.17.7"
+  },
+  "devDependencies": {
+    "@effect/language-service": "^0.28.3",
+    "@effect/vitest": "^0.25.0",
+    "tsup": "^8.0.0",
+    "vitest": "^3.2.4"
+  }
+}
